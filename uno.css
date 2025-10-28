@@ -1,0 +1,21 @@
+body{
+    display: flex;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+}
+.contenedor{
+    background-color: aquamarine;
+    height: 700px;
+    width: 700px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.caja{
+    background-color: black;
+    color: white;
+    height: 120px;
+    width: 120px;
+    text-align: center;
+}
